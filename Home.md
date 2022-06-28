@@ -1,4 +1,4 @@
-![icon](./assets/icon.png)
+![icon](https://github.com/CaptPlasma/Bootleg-Space-Invaders/blob/master/assets/icon.png)
 
 [# The Space Force Wiki](https://github.com/CaptPlasma/Bootleg-Space-Invaders/wiki#the-space-force-wiki)
 ***
