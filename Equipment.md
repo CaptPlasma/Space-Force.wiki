@@ -1,6 +1,6 @@
 # Weapons Available to the Space Force
 
-## Laser Gun
+## Laser Cannon
 
 ## Laser Beam
 
