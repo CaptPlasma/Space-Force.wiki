@@ -18,4 +18,4 @@ Finally, run **main.py** by using the command <code>python main.py</code> in the
 
 # The story
 
-You are a fairly new initiate to the galactical power known as the Space Force. After being sent around on various small tasks, you have finally been deployed. Your mission? Locate and defeat the leader of the insurgent army.
+You finally joined the galactical power known as the Space Force as a young lad after years of wishing to follow in your father's footsteps. However, it has not been as you dreamed. You were sent through harsh training exercises and sent around to complete various small tasks. Right before you were about to give up on your dreams of honour and glory, you have been deployed. Your mission? Locate and defeat the leader of the insurgent army.
